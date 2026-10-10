@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://geegee.in/sitemap.xml
